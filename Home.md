@@ -16,81 +16,83 @@ Alternativ kann [diagrams.net](https://www.diagrams.net/) hier heruntergeladen u
 
 draw.io starten und ein neue Diagramm beginnen
 
-![''](img/lib_01_start.png)
+![''](img/lib_01_start.png?raw=true)
 
 im Menu "Datei" den Eintrag "Bibliothek öffnen..." auswählen
 
-![''](img/lib_02_open.png)
+![''](img/lib_02_open.png?raw=true)
 
 die heruntergelanden [Bibliothek](https://raw.githubusercontent.com/ebesch/genogram_drawio/main/genogram_de.xml) auswählen und öffnen
 
-![''](img/lib_03_select_downloaded.png)
+![''](img/lib_03_select_downloaded.png?raw=true)
 
 links im Bereich "Formen" befinden sich nun unter "genogram_de" die wichtigsten Formen / Symbole für ein Genogramm
 
-![''](img/lib_04_added.png)
+![''](img/lib_04_added.png?raw=true)
 
 ## Genogramm erstellen
 
 draw.io starten und ein neues leeres Diagramm erstellen
 
-![''](img/create_01_start.png)
+![''](img/create_01_start.png?raw=true)
 
 Diagramm unter einem eindeutigen Namen speichern, dazu unter dem Menu "Datei" den Eintrag "Speichern unter..." auswählen ...
 
-![''](img/create_02_save-as.png)
+![''](img/create_02_save-as.png?raw=true)
 
 einen Namen eigeben und speichern
 
-![''](img/create_03_save-as.png)
+![''](img/create_03_save-as.png?raw=true)
 
 Nun mit dem Klienten beginnen.  
 z. B. mit dem Symbol weiblich
 
-![''](img/create_04_insert_person.png)
+![''](img/create_04_insert_person.png?raw=true)
 
 auf dem Text "Name" und "Alter" klicken und die entsprechenden Daten eintragen  
 und das Symbol "Klienten-Markierung" auswählen und über den Klienten legen  
 ggf. diese beiden Symbole gruppieren: Menu "Anordnen" dann "Gruppieren" auswählen
 
-![''](img/create_05_person_group.png)
+![''](img/create_05_person_group.png?raw=true)
 
-![''](img/create_06_person_with_name_and_marker.png)
+![''](img/create_06_person_with_name_and_marker.png?raw=true)
 
 weiter Symbole für Eltern und Geschwister einfügen
 
-![''](img/create_07_insert_family.png)
+![''](img/create_07_insert_family.png?raw=true)
 
 Symbol "Verknüpfung" (Linie) auswählen und die Enden der "Verknüpfung" zu den Eltern ziehen  
 In der Mitte der "Verknüpfung" Punkte herausziehen ...
 
-![''](img/create_08_add_link.png)
+![''](img/create_08_add_link.png?raw=true)
 
 um die Linie u-förmig zu gestalten
 
-![''](img/create_09_move_link.png)
+![''](img/create_09_move_link.png?raw=true)
 
 mit weiteren "Verknüpfungen" Linen von den Kindern zu der Eltern "Verknüpfung" ziehen
 
-![''](img/create_10_add_links.png)
+![''](img/create_10_add_links.png?raw=true)
 
 da die Namen der Eltern von der "Verknüpfung" verdeckt sind verschieben wir sie etwas
 
-![''](img/create_11_move_name.png)
+![''](img/create_11_move_name.png?raw=true)
 
 dazu markieren wir des Namen und wählen rechts auf dem Reiter "Text" z. B. linksbündig aus
 
-![''](img/create_12_move_name.png)
+![''](img/create_12_move_name.png?raw=true)
 
 nun noch den Partner der Klientin einfügen  
 die Klientin markieren und ...
 
-![''](img/create_13_select_person.png)
+![''](img/create_13_select_person.png?raw=true)
 
 etwas herunter ziehen
 
-![''](img/create_14_move_person.png)
+![''](img/create_14_move_person.png?raw=true)
 
 Das Symbol für den Partner einfügen
 
-![''](img/create_15_insert_partner.png)
+![''](img/create_15_insert_partner.png?raw=true)
+
+
