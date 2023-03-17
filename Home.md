@@ -95,4 +95,7 @@ Das Symbol für den Partner einfügen
 
 ![''](img/create_15_insert_partner.png?raw=true)
 
+### Beispiel
+
+[Beispiel Genogramm (rechte Maustaste, Link speichern unter ...)](Familie.xml)
 
