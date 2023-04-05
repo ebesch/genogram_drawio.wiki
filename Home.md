@@ -10,7 +10,7 @@ Ein Genogramm ist eine graphische Darstellung der Familien- und Geschwisterkonst
 
 ## Installation
 
-Alternativ kann [diagrams.net](https://www.diagrams.net/) hier heruntergeladen und auf dem lokalen Computer installiert werden. Die ["genogram library"](https://raw.githubusercontent.com/ebesch/genogram_drawio/main/genogram_de.xml) muss dann ebenfalls heruntergeladen werden und in diagrams.net eingebunden werden.
+Alternativ kann [diagrams.net](https://www.diagrams.net/) hier heruntergeladen und auf dem lokalen Computer installiert werden. Die ["genogram library"](https://raw.githubusercontent.com/ebesch/genogram_drawio/main/genogram_de.xml) muss dann ebenfalls heruntergeladen werden (rechte Maustaste, Link speichern unter) und in diagrams.net eingebunden werden.
 
 ### Bibliothek einbinden
 
@@ -22,7 +22,7 @@ im Menu "Datei" den Eintrag "Bibliothek öffnen..." auswählen
 
 ![''](img/lib_02_open.png?raw=true)
 
-die heruntergelanden [Bibliothek](https://raw.githubusercontent.com/ebesch/genogram_drawio/main/genogram_de.xml) auswählen und öffnen
+die heruntergelanden [Bibliothek](https://raw.githubusercontent.com/ebesch/genogram_drawio/main/genogram_de.xml) (rechte Maustaste, Link speichern unter) auswählen und öffnen
 
 ![''](img/lib_03_select_downloaded.png?raw=true)
 
@@ -97,5 +97,5 @@ Das Symbol für den Partner einfügen
 
 ### Beispiel
 
-[Beispiel Genogramm (rechte Maustaste, Link speichern unter ...)](Familie.xml)
+[Beispiel Genogramm](Familie.xml) (herunterladen mit: rechte Maustaste, Link speichern unter)
 
