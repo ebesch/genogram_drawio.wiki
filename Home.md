@@ -14,7 +14,7 @@ Alternativ kann [diagrams.net](https://www.diagrams.net/) hier heruntergeladen u
 
 ### Bibliothek einbinden
 
-draw.io starten und ein neue Diagramm beginnen
+draw.io starten und ein neues Diagramm beginnen
 
 ![''](img/lib_01_start.png?raw=true)
 
@@ -49,8 +49,8 @@ z. B. mit dem Symbol weiblich
 
 ![''](img/create_04_insert_person.png?raw=true)
 
-auf dem Text "Name" und "Alter" klicken und die entsprechenden Daten eintragen  
-und das Symbol "Klienten-Markierung" auswählen und über den Klienten legen  
+auf den Text "Name" und "Alter" klicken und die entsprechenden Daten eintragen  
+das Symbol "Klienten-Markierung" auswählen und über den Klienten legen  
 ggf. diese beiden Symbole gruppieren: Menu "Anordnen" dann "Gruppieren" auswählen
 
 ![''](img/create_05_person_group.png?raw=true)
@@ -66,7 +66,7 @@ In der Mitte der "Verknüpfung" Punkte herausziehen ...
 
 ![''](img/create_08_add_link.png?raw=true)
 
-um die Linie u-förmig zu gestalten
+um die Line der "Verknüpfung" zu gestalten
 
 ![''](img/create_09_move_link.png?raw=true)
 
